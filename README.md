@@ -1,7 +1,7 @@
 ## 项目
 
 - **[boss-candidate-tool](https://github.com/KuroNya39/boss-candidate-tool)** — BOSS直聘候选人AI评分助手 [![stars](https://img.shields.io/github/stars/KuroNya39/boss-candidate-tool?color=39c5bb&label=)](https://github.com/KuroNya39/boss-candidate-tool/stargazers)
-- **[resume-ai-scorer](https://github.com/KuroNya39/resume-ai-scorer)** — 简历 AI 评分助手 [![stars](https://img.shields.io/github/stars/KuroNya39/resume-ai-scorer?color=39c5bb&label=)](https://github.com/KuroNya39/resume-ai-scorer/stargazers)
+- **[resume-ai-scorer](https://github.com/KuroNya39/resume-ai-scorer)** — 简历 AI 评分助手
 - **[hr-data-dashboard](https://github.com/KuroNya39/hr-data-dashboard)** — HTML HR 数据看板
 - **[kuro-no-nekohouse](https://github.com/KuroNya39/kuro-no-nekohouse)** — 个人网站「黒の猫窝」 [在线访问](https://kuronya39.github.io/kuro-no-nekohouse/)
 - **[design-system-writing](https://github.com/KuroNya39/design-system-writing)** — 半自动建立 / 维护设计系统的 Skill
